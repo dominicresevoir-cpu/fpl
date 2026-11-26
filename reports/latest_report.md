@@ -1,5 +1,5 @@
-# FPL Recommendation — Gameweek 11
+# FPL Recommendation — Gameweek 12
 
-*Generated 2026-11-21T15:56 | squad data: approximate — last public picks from GW10, bank/FT are manual overrides from .env*
+*Generated 2026-11-26T18:19 | squad data: approximate — last public picks from GW11, bank/FT are manual overrides from .env*
 
 
